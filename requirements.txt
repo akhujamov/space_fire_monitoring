@@ -1,0 +1,4 @@
+pystac-client
+planetary-computer
+rioxarray
+scipy
